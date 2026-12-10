@@ -1,0 +1,14 @@
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\BackApplication.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\config\CorsConfig.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\config\CorsProperties.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\controller\AmigoSecretoController.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\controller\StatusController.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\exception\DadosInvalidosException.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\exception\ErroResposta.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\exception\GlobalExceptionHandler.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\exception\ParticipanteNaoEncontradoException.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\exception\RegraNegocioException.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\model\Participante.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\model\Revelacao.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\model\StatusSorteio.java
+C:\Users\gabri\OneDrive\Desktop\reavaliacao\back\src\main\java\com\example\back\service\AmigoSecretoService.java

@@ -1,0 +1,11 @@
+com\example\back\controller\AmigoSecretoController.class
+com\example\back\exception\ErroResposta.class
+com\example\back\exception\DadosInvalidosException.class
+com\example\back\model\Participante.class
+com\example\back\model\Revelacao.class
+com\example\back\exception\ParticipanteNaoEncontradoException.class
+com\example\back\service\AmigoSecretoService.class
+com\example\back\exception\GlobalExceptionHandler.class
+com\example\back\exception\RegraNegocioException.class
+com\example\back\controller\StatusController.class
+com\example\back\model\StatusSorteio.class
